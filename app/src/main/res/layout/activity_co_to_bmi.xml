@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity_co_to_bmi"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kalkulator BMI"
+        android:textSize="50dp"
+        android:background="#892EFF"
+        android:textAlignment="center"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Co to jest BMI"
+        android:textSize="30dp"
+        android:textAlignment="center"
+        android:textColor="#464343"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BMI jest standardowym wskaźnikiem oceny masy ciała wykorzystywanym do oceny porównawczej gdyż dobrze koreluje z zawartością tkanki tłuszczowej w organizmie i jest raczej niezależny od wzrostu"
+        android:textSize="15dp"
+        android:textAlignment="center" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="30dp"
+        android:textAlignment="center"
+        android:textColor="#464343"
+        android:id="@+id/yourBMI"
+        android:text="Twoje"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="15dp"
+        android:textAlignment="center"
+        android:id="@+id/bmiShow"/>
+</LinearLayout>
